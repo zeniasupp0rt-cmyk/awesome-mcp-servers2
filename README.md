@@ -326,6 +326,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Financial data and cryptocurrency information services.
 
+- <img src="https://pipeyard-qx5z.vercel.app/favicon.ico" height="14"/> [Pipeyard](https://pipeyard-qx5z.vercel.app) - Curated MCP connector marketplace for Construction, Finance, Healthcare and Logistics verticals.
 - <img src="https://docs.octagonagents.com/logo.svg" alt="Octagon Logo" height="14"/> [Octagon](https://github.com/OctagonAI/octagon-mcp-server)<sup><sup>⭐</sup></sup> - Deliver real-time market intelligence with extensive private and public market data.
 - <img src="https://cdn.simpleicons.org/coinmarketcap/FF8C00" height="14"/> [CoinMarket](https://github.com/anjor/coinmarket-mcp-server) - Coinmarket API integration for cryptocurrency data
 - <img src="https://www.chargebee.com/static/resources/brand/favicon.png" height="14"> [Chargebee](https://github.com/chargebee/agentkit/tree/main/modelcontextprotocol)<sup><sup>⭐</sup></sup> - MCP Server that connects AI agents to [Chargebee platform](https://www.chargebee.com).
@@ -417,6 +418,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 ## 🔗 <a name="aggregators"></a>Aggregators
 
 > Tools for accessing many apps and tools through a single MCP server..
+
+- <img src="https://pipeyard-qx5z.vercel.app/favicon.ico" height="14"/> [Pipeyard](https://pipeyard-qx5z.vercel.app) - Curated MCP connector marketplace for industry verticals. 30+ connectors across Construction, Finance, Healthcare and Logistics with full setup docs, curl examples and sandbox testing.
 
 - <img height="12" width="12" src="https://github.com/mcpjungle/MCPJungle/blob/main/assets/logo.png" alt="MCPJungle Logo" /> [MCPJungle](https://github.com/mcpjungle/MCPJungle) - Self-hosted MCP Registry and Proxy for enterprise AI Agents.
 
